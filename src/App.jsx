@@ -1,12 +1,20 @@
 import ClockCard from "./ClockCard"
 import "./App.css"
+import { Globe } from "lucide-react";
 
 function App() {
   return (
     <main className="app">
       <section className="hero">
         <p className="eyebrow">Global time dashboard</p>
-        <h1>World Clock</h1>
+        
+        <h1>
+  World <span className="accent">Clock</span>
+ 
+</h1>
+        <p className="tagline">
+  Live local times around the world
+</p>
       </section>
 
       <section className="clock-grid">
